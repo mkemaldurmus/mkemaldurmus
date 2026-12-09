@@ -29,7 +29,7 @@ Recently, I’ve been focusing on **AI-assisted development**, **LLM/RAG systems
 
 ## 🚢 Featured Projects
 
-- **[Zihin](https://zihin.engineer)** — AI bookmark & knowledge library (`PostgreSQL` + `pgvector` + RAG) that syncs **[GitHub Stars](https://zihin.engineer/github-stars-manager)**, **[X bookmarks](https://zihin.engineer/twitter-bookmark-manager)**, **[LinkedIn saved posts](https://zihin.engineer/linkedin-saved-posts-manager)**, and **Chrome bookmarks** into one semantically searchable vault with cited AI chat. ([Chrome Extension](https://zihin.engineer/extension) · [Chrome Web Store](https://chromewebstore.google.com/detail/zihin-bookmark-sync/pmmhbcihomllmkohccogdiipinhhjobj))
+- **[Zihin](https://zihin.engineer)** — AI bookmark & knowledge library (`PostgreSQL` + `pgvector` + RAG) that syncs **[GitHub Stars](https://zihin.engineer/github-stars-manager)**, **[X bookmarks](https://zihin.engineer/twitter-bookmark-manager)**, **[LinkedIn saved posts](https://zihin.engineer/linkedin-saved-posts-manager)**, and **Chrome bookmarks** into one semantically searchable vault with cited AI chat and a **[40-tool MCP server](https://zihin.engineer/mcp-bookmark-manager)** for Claude & Cursor. ([Chrome Extension](https://zihin.engineer/extension) · [Chrome Web Store](https://chromewebstore.google.com/detail/zihin-bookmark-sync/pmmhbcihomllmkohccogdiipinhhjobj))
 - **[seo-signal](https://github.com/mkemaldurmus/seo-signal)** — Zero-dependency CLI (`npx seo-signal`) to detect content staleness, mine autocomplete keyword gaps, and check sitemap drift directly against built HTML.
 
 ---
